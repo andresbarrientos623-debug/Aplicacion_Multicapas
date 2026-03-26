@@ -1,0 +1,14 @@
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\bin\Debug\Aplicaion_Multicapas.exe.config
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\bin\Debug\Aplicaion_Multicapas.exe
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\bin\Debug\Aplicaion_Multicapas.pdb
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicacion_Multicapas.csproj.AssemblyReference.cache
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicaion_Multicapas.exe.config
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicaion_Multicapas.logins.resources
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicaion_Multicapas.Properties.Resources.resources
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicacion_Multicapas.csproj.GenerateResource.cache
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicacion_Multicapas.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicaion_Multicapas.exe
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicaion_Multicapas.pdb
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicaion_Multicapas.FrmEmpleados.resources
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicaion_Multicapas.FrmListaEmpleados.resources
+C:\Users\ADMIN\OneDrive\Documentos\Dubier\stock\Aplicaion_Multicapas\Aplicaion_Multicapas\obj\Debug\Aplicaion_Multicapas.FrmSeguridad.resources
